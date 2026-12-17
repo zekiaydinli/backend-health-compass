@@ -86,15 +86,15 @@ OpenAPI is enabled with `AddOpenApi()` / `MapOpenApi()` in **Development** (`Mic
 
 Representative healthcare tags from a local run (`http://127.0.0.1:5105`):
 
-![OpenAPI healthcare endpoints](swagger-openapi-endpoints.webp)
+![OpenAPI healthcare endpoints](swagger-openapi-endpoints.png)
 
 `POST /api/Chat` request body (`GeminiChatRequestDTO`):
 
-![Chat endpoint request schema](swagger-chat-endpoint.webp)
+![Chat endpoint request schema](swagger-chat-endpoint.png)
 
 Synthetic local call with an empty message (no personal health data). The controller validates before Gemini:
 
-![Chat empty-message 400](api-chat-validation-response.webp)
+![Chat empty-message 400](api-chat-validation-response.png)
 
 ```http
 POST /api/Chat
